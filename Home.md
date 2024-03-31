@@ -1,3 +1,5 @@
+# Startup SBOM
+*
 
 The objective of the project is to examine the startup process and establish connections between all the packages that initiate during boot and the corresponding services associated with them. The project aims to ensure clarity regarding the execution of packages and executables, as well as their potential impact on the system. This effort is particularly valuable for streamlining the investigation process in reverse engineering vulnerable packages.
 
