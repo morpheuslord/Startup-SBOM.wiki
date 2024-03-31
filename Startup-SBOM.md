@@ -47,7 +47,7 @@ The CHROOT analysis feature of the tool involves a comprehensive examination of 
 
 5. **Detailed Documentation:** For further insight and reference, detailed documentation regarding the CHROOT analysis feature is provided, outlining its functionalities, usage instructions, and potential applications.
 
-For more comprehensive information on CHROOT analysis, refer to the detailed documentation provided in the following link: [Detailed Docs: Chroot Analysis](Chroot%20Analysis.md)
+For more comprehensive information on CHROOT analysis, refer to the detailed documentation provided in the `Chroot Analysis documentation`
 
 **STATIC Analysis:**
 
@@ -55,7 +55,7 @@ The STATIC analysis functionality of the tool encompasses two distinct methods: 
 
 1. **Service Method:**
    - **Basis of Analysis:** This method utilizes the `.service` files located in the `/lib/systemd/system` directory as the foundation for conducting static analysis.
-   - **Procedure:** The tool systematically parses through these `.service` files, extracting relevant information pertaining to service configurations, dependencies, and other pertinent details.
+   - **Procedure:** The tool systematically parses through these `.service` files, extracting relevant information about service configurations, dependencies, and other pertinent details.
    - **Analysis Output:** The output of this analysis provides insights into the systemd services configured on the system, facilitating a comprehensive understanding of their functionalities and interdependencies.
 
 2. **Info Method:**
@@ -63,4 +63,4 @@ The STATIC analysis functionality of the tool encompasses two distinct methods: 
    - **Analysis Scope:** By analyzing these `.list` files, the tool gathers information regarding installed packages, their associated files, and related metadata.
    - **Insight Generation:** The output derived from this analysis offers insights into the installed packages on the system, their components, and relevant configuration details.
 
-For further exploration and reference, detailed documentation elucidating the STATIC analysis feature is provided through the following link: [Detailed Docs: Static Analysis](Static%20Analysis.md)
+For further exploration and reference, detailed documentation elucidating the STATIC analysis feature is provided through the `Static Analysis documentation`
