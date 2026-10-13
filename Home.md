@@ -16,7 +16,13 @@ concrete, ranked security findings. Nothing in the target is ever mounted,
 extracted or modified, and in the default static mode nothing is executed.
 
 > [!TIP]
-> **What's new in 2.0.1 (latest release)**
+> **Latest release: 2.0.2**
+> **2.0.2** is a bug-fix release: the live analyst no longer stops with an error on
+> Claude Haiku, and re-running a release no longer fails or re-publishes what already
+> exists.
+>
+> **New in 2.0.1:**
+>
 > * **[Chroot mode](Chroot-Mode)**: `--mode chroot` confirms the static results with the
 >   target's own loader, `systemctl` and package manager, run only inside an unprivileged,
 >   read-only, network-less bubblewrap sandbox.
