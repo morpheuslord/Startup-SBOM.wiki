@@ -1,2 +1,1 @@
-Want to connect:
-- [Linkedin](https://www.linkedin.com/in/chiranjeevi-g-naidu/)
+This wiki is generated from [`Docs/`](https://github.com/morpheuslord/Startup-SBOM/tree/main/Docs) on `main` by [`tools/docs_to_wiki.py`](https://github.com/morpheuslord/Startup-SBOM/blob/main/tools/docs_to_wiki.py); edits made here are overwritten on the next sync, so please change the files in the repository instead. The documentation is also published at [https://morpheuslord.github.io/Startup-SBOM/](https://morpheuslord.github.io/Startup-SBOM/).
