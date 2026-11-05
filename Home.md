@@ -16,7 +16,11 @@ concrete, ranked security findings. Nothing in the target is ever mounted,
 extracted or modified, and in the default static mode nothing is executed.
 
 > [!TIP]
-> **Latest release: 2.0.4**
+> **Latest release: 2.0.5**
+> **2.0.5** is a security release: it ships patched joserfc and pyasn1.
+> If you installed with pip or `uv tool`, upgrade the dependencies too
+> (`uv tool upgrade startup-sbom`).
+>
 > **2.0.4** is a security release: it ships patched certifi, fastmcp-slim and authlib.
 > If you installed with pip or `uv tool`, upgrade the dependencies too
 > (`uv tool upgrade startup-sbom`).
