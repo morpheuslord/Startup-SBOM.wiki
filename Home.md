@@ -16,7 +16,25 @@ concrete, ranked security findings. Nothing in the target is ever mounted,
 extracted or modified, and in the default static mode nothing is executed.
 
 > [!TIP]
-> **Latest release: 2.0.5**
+> **Latest release: 2.1.1**
+> **2.1.1** is a bug-fix release: the rpm reader no longer crashes on a corrupt header
+> with oversized file modes (found by fuzzing), and the daily
+> [offline intel bundle](Corporate-Networks#the-published-daily-bundle) publishes
+> again.
+>
+> **New in 2.1.0:**
+>
+> * **Bring your own SBOM and VEX**: [enrich](Enrich-an-Existing-SBOM) an existing CycloneDX or SPDX
+>   SBOM with the scan's findings, and apply OpenVEX, CycloneDX VEX and CSAF statements.
+> * **Gating in CI**: [policy as code and exceptions](Policy-and-Exceptions), [diff mode](Diff-Mode),
+>   and [rematch](Rematch-and-Result-Cache) of stored reports without the target.
+> * **More targets and outputs**: [registry images](Registry-Targets),
+>   [Kubernetes](Kubernetes), [compliance profiles](Compliance-Profiles),
+>   [fix artifacts](Fix-Artifacts), SPDX 3.0.1 and [OCSF](SIEM-OCSF).
+> * **Air gaps and enterprise LLMs**: a signed offline intel bundle, proxy CA support
+>   ([Corporate networks](Corporate-Networks)), and Bedrock, Azure OpenAI and Vertex
+>   AI routes ([Intelligence and AI](Intelligence-and-AI)).
+>
 > **2.0.5** is a security release: it ships patched joserfc and pyasn1.
 > If you installed with pip or `uv tool`, upgrade the dependencies too
 > (`uv tool upgrade startup-sbom`).
